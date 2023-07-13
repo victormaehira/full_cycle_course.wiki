@@ -13,6 +13,8 @@ _kind create cluster_
 
 Install kubectl https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
+kubectl cluster-info --context kind-kind
+
 
 
 
