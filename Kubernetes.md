@@ -20,6 +20,11 @@ kubectl get nodes
 
 ## Cluster multi node
 
+kind get clusters
+
+
+
+
 
 
 
