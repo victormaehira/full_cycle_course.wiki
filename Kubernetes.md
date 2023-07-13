@@ -30,6 +30,10 @@ kind create cluster --config=k8s/kind.yaml --name=fullcyle
 
 kubectl cluster-info --context kind-fullcyle
 
+kubectl config get-clusters
+
+
+
 
 
 
