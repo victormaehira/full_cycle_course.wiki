@@ -17,7 +17,7 @@ kubectl cluster-info --context kind-kind
 
 kubectl get nodes
 
-<hr>
+
 ## Cluster multi node
 
 
