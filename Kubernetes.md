@@ -24,7 +24,7 @@ kind get clusters
 
 kind delete clusters kind
 
-kind create cluster --config=k8s/kind.yaml
+kind create cluster --config=k8s/kind.yaml --name=fullcyle
 
 
 
