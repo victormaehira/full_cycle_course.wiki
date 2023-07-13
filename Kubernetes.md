@@ -28,6 +28,8 @@ kind create cluster --config=kind.yaml --name=fullcyle
 
 kind create cluster --config=k8s/kind.yaml --name=fullcyle
 
+kubectl cluster-info --context kind-fullcyle
+
 
 
 
