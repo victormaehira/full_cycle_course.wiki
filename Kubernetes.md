@@ -15,6 +15,8 @@ Install kubectl https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
 kubectl cluster-info --context kind-kind
 
+kubectl get nodes
+
 
 
 
