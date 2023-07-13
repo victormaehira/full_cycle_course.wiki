@@ -22,6 +22,10 @@ kubectl get nodes
 
 kind get clusters
 
+kind delete clusters kind
+
+
+
 
 
 
