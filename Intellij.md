@@ -8,3 +8,7 @@ https://www.jetbrains.com/idea/guide/tips/new-class/#:~:text=Press%20%E2%8C%981%
 
 Alt+Insert (Windows/Linux)
 
+https://blog.jetbrains.com/idea/2020/03/top-15-intellij-idea-shortcuts/#:~:text=%E2%8C%981%20or%20Alt%2B1&text=%E2%8C%981%20(MacOS)%20or%20Alt,keys%20and%20search%20by%20typing.
+
+Alt+1 (focus on project tab)
+
