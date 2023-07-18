@@ -38,6 +38,10 @@ kubectl port-forward pod/goserver 8000:80
 
 kubectl delete pod goserver
 
+## ReplicaSet
+
+kubectl get replicasets
+
 
 
 
