@@ -42,6 +42,14 @@ kubectl delete pod goserver
 
 kubectl get replicasets
 
+kubectl get pods (pegar o name)
+
+kubectl delete pod <name>
+
+Exemplo: kubectl delete pod goserver-fzx8b
+
+
+
 
 
 
