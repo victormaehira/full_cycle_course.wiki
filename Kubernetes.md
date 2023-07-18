@@ -32,6 +32,10 @@ kubectl cluster-info --context kind-fullcyle
 
 kubectl config get-clusters
 
+kubectl apply -f fc-k8s/pod.yaml
+
+
+
 
 
 
