@@ -36,6 +36,8 @@ kubectl apply -f fc-k8s/pod.yaml
 
 kubectl port-forward pod/goserver 8000:80
 
+kubectl delete pod goserver
+
 
 
 
