@@ -56,6 +56,8 @@ kubectl delete replicaset <name>
 
 Exemplo: kubectl delete replicaset goserver
 
+kubectl get deployments
+
 
 
 
