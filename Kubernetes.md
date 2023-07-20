@@ -50,7 +50,7 @@ Exemplo: kubectl delete pod goserver-fzx8b
 
 kubectl describe pod <name>
 
-Exemplo: ubectl describe pod goserver-6qrtd
+Exemplo: kubectl describe pod goserver-6qrtd
 
 
 
