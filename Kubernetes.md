@@ -52,6 +52,11 @@ kubectl describe pod <name>
 
 Exemplo: kubectl describe pod goserver-6qrtd
 
+kubectl delete replicaset <name>
+
+Exemplo: kubectl delete replicaset goserver
+
+
 
 
 
