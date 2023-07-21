@@ -58,6 +58,9 @@ Exemplo: kubectl delete replicaset goserver
 
 kubectl get deployments
 
+kubectl rollout history deployment <name>
+
+Exemplo: kubectl rollout history deployment goserver
 
 
 
