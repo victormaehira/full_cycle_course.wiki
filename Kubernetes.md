@@ -74,6 +74,9 @@ kubectl get sevices
 
 kubectl get svc
 
+kubectl port-forward svc/goserver-service 8000:80
+
+
 
 
 
