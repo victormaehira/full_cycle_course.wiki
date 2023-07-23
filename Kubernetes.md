@@ -56,6 +56,8 @@ kubectl delete replicaset <name>
 
 Exemplo: kubectl delete replicaset goserver
 
+## Deployment
+
 kubectl get deployments
 
 kubectl rollout history deployment <name>
@@ -65,6 +67,10 @@ Exemplo: kubectl rollout history deployment goserver
 kubectl rollout undo deployment goserver
 
 kubectl rollout undo deployment goserver --to-revisio=<numero_da_revisao>
+
+## Sevice
+
+
 
 
 
