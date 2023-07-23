@@ -72,6 +72,8 @@ kubectl rollout undo deployment goserver --to-revisio=<numero_da_revisao>
 
 kubectl get sevices
 
+kubectl get svc
+
 
 
 
