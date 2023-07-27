@@ -76,6 +76,8 @@ kubectl get svc
 
 kubectl port-forward svc/goserver-service 8000:80
 
+kubectl proxy --port=8080
+
 
 
 
