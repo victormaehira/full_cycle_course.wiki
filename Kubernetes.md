@@ -79,6 +79,8 @@ kubectl port-forward svc/goserver-service 8000:80
 Exemplo API do kubernetes na porta 8080:<br>
 kubectl proxy --port=8080
 
+## NodePort
+
 
 
 
