@@ -81,6 +81,9 @@ kubectl proxy --port=8080
 
 ## NodePort
 
+ClusterIP: exposes the Service on a cluster-internal IP.<br>
+NodePort: exposes the Service on each Node's IP at a static port.<br>
+
 ## LoadBalancer
 
 
