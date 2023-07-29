@@ -81,6 +81,8 @@ kubectl proxy --port=8080
 
 ## NodePort
 
+## LoadBalancer
+
 
 
 
