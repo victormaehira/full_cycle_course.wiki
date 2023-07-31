@@ -88,7 +88,9 @@ NodePort: exposes the Service on each Node's IP at a static port.<br>
 
 LoadBalancer: exposes the Service externally using an external load balancer ( type: LoadBalancer).
 
-## Environmen variables
+## Environment variables
+
+
 
 
 
