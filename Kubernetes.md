@@ -90,6 +90,10 @@ LoadBalancer: exposes the Service externally using an external load balancer ( t
 
 ## Environment variables
 
+## ConfigMap
+
+
+
 
 
 
