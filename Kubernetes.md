@@ -107,6 +107,10 @@ obs: on 2023-08-07, the environment was started with the commands below:<br>
 * kubectl apply -f service.yaml
 * kubectl port-forward svc/goserver-service 9000:80
 
+Run bash inside container sample command:<br>
+kubectl exec -it goserver-9f977b658-td28v /bin/bash
+
+kubectl apply -f configmap-family.yaml
 
 
 
