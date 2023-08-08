@@ -98,6 +98,18 @@ LoadBalancer: exposes the Service externally using an external load balancer ( t
 
 kubectl apply -f configmap-env.yaml
 
+obs: on 2023-08-07, the environment was started with the commands below:<br>
+* kind create cluster
+* kubectl apply -f configmap-env.yaml
+* kubectl apply -f deployment.yaml
+* kubectl apply -f service.yaml
+* kubectl port-forward svc/goserver-service 9000:80
+
+
+
+
+
+
 
 
 
