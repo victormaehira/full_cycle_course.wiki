@@ -92,6 +92,8 @@ LoadBalancer: exposes the Service externally using an external load balancer ( t
 
 ## ConfigMap
 
+kubectl apply -f configmap-env.yaml
+
 
 
 
