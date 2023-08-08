@@ -94,6 +94,8 @@ LoadBalancer: exposes the Service externally using an external load balancer ( t
 
 ## Environment variables
 
+In the first example, env variables were declared in deployment.yaml (env, name/value fields). Then, they were exported to configmap-env.yaml.
+
 ## ConfigMap
 
 kubectl apply -f configmap-env.yaml
