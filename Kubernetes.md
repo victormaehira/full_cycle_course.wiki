@@ -114,7 +114,7 @@ kubectl apply -f configmap-family.yaml
 
 ## Secret
 
-kubectl apply -f secrect.yaml
+kubectl apply -f secret.yaml
 
 
 
