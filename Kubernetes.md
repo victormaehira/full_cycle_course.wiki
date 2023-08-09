@@ -112,6 +112,7 @@ kubectl exec -it goserver-9f977b658-td28v /bin/bash
 
 kubectl apply -f configmap-family.yaml
 
+## Secret
 
 
 
